@@ -1,0 +1,21 @@
+{
+  "name": "mcp_masterclass",
+  "version": "1.0.0",
+  "description": "1. createMCP folder \r     - file inside with .py demonstrates the creation of first mcp server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coder-singh1699/mcp_masterclass.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/coder-singh1699/mcp_masterclass/issues"
+  },
+  "homepage": "https://github.com/coder-singh1699/mcp_masterclass#readme"
+}

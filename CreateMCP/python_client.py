@@ -3,7 +3,7 @@ from mcp.client.stdio import stdio_client
 from mcp import ClientSession, StdioServerParameters, client
 import asyncio
 
-# Path to the MCP server scriptw
+# Path to the MCP server script
 mcp_server_script = os.path.join((os.path.dirname(os.path.abspath(__file__))), "first_mcp_server_stdio.py")
 print(f"Starting MCP server from script: {mcp_server_script}")
 
